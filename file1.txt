@@ -1,0 +1,2 @@
+This is the first file containing Linux file operation basics.
+This is the second file containing append operation practice.
